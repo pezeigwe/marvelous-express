@@ -10,7 +10,7 @@
 // Use 234 followed by the number.
 // Do not include + or spaces.
 
-const BUSINESS_WHATSAPP = "234XXXXXXXXXX";
+const BUSINESS_WHATSAPP = "2349013245918"; // Replace this with the actual business WhatsApp number.
 
 // Replace this with the actual business address.
 const BUSINESS_ADDRESS = "Add your business address here";
@@ -20,7 +20,7 @@ const BUSINESS_ADDRESS = "Add your business address here";
 
 function openWhatsApp(message) {
 
-    if (BUSINESS_WHATSAPP === "234XXXXXXXXXX") {
+    if (BUSINESS_WHATSAPP === "2349013245918") {
         alert("Please add the business WhatsApp number in script.js first.");
         return;
     }
