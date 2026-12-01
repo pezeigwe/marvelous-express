@@ -1,0 +1,770 @@
+/* =================================
+   MARVELOUS EXPRESS WEBSITE
+   ================================= */
+
+:root {
+    --green: #183d2b;
+    --dark-green: #102c1e;
+    --gold: #c6a15b;
+    --cream: #faf8f1;
+    --white: #ffffff;
+    --text: #343b35;
+    --muted: #777d75;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'DM Sans', sans-serif;
+    color: var(--text);
+    background: var(--white);
+    line-height: 1.7;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.section-padding {
+    padding: 90px 0;
+}
+
+img {
+    width: 100%;
+    display: block;
+    object-fit: cover;
+}
+
+a {
+    text-decoration: none;
+}
+
+button {
+    font-family: inherit;
+    cursor: pointer;
+}
+
+
+/* NAVIGATION */
+
+.header {
+    background: var(--white);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 15px rgba(0,0,0,0.06);
+}
+
+.navbar {
+    min-height: 82px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.logo {
+    font-family: 'Playfair Display', serif;
+    color: var(--green);
+    font-size: 21px;
+    font-weight: 800;
+    line-height: 1.2;
+}
+
+.logo span {
+    color: var(--gold);
+}
+
+.logo small {
+    display: block;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 9px;
+    letter-spacing: 2px;
+    margin-top: 5px;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+    list-style: none;
+}
+
+.nav-links a {
+    color: var(--text);
+    font-size: 13px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: var(--gold);
+}
+
+.nav-button,
+.primary-button {
+    display: inline-block;
+    background: var(--green);
+    color: var(--white);
+    padding: 13px 23px;
+    border-radius: 5px;
+    font-size: 13px;
+    font-weight: 700;
+    transition: 0.3s;
+}
+
+.nav-button:hover,
+.primary-button:hover {
+    background: var(--gold);
+    color: var(--dark-green);
+    transform: translateY(-2px);
+}
+
+.menu-toggle {
+    display: none;
+    border: none;
+    background: none;
+    color: var(--green);
+    font-size: 27px;
+}
+
+
+/* HERO SECTION */
+
+.hero {
+    min-height: 620px;
+    position: relative;
+    display: flex;
+    align-items: center;
+
+    background:
+        linear-gradient(
+            90deg,
+            rgba(13, 39, 26, 0.93),
+            rgba(13, 39, 26, 0.55)
+        ),
+        url("images/hero-foodstuff.jpg");
+
+    background-size: cover;
+    background-position: center;
+    color: white;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    padding-top: 65px;
+    padding-bottom: 65px;
+}
+
+.eyebrow,
+.section-label {
+    display: inline-block;
+    color: var(--gold);
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 3px;
+    margin-bottom: 18px;
+}
+
+.hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(38px, 5.5vw, 68px);
+    line-height: 1.15;
+    max-width: 750px;
+    margin-bottom: 22px;
+}
+
+.hero h1 span {
+    color: #e2bd76;
+    display: block;
+}
+
+.hero p {
+    max-width: 580px;
+    font-size: 16px;
+    color: #f0eee7;
+    margin-bottom: 30px;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.secondary-button {
+    display: inline-block;
+    color: white;
+    border: 1px solid white;
+    padding: 12px 23px;
+    border-radius: 5px;
+    font-size: 13px;
+    font-weight: 700;
+    transition: 0.3s;
+}
+
+.secondary-button:hover {
+    background: white;
+    color: var(--green);
+}
+
+.hero-note {
+    margin-top: 35px;
+    color: #e7d5ae;
+    font-size: 12px;
+    letter-spacing: 1px;
+}
+
+
+/* TRUST STRIP */
+
+.trust-strip {
+    background: var(--green);
+    color: white;
+    padding: 22px 0;
+}
+
+.trust-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    text-align: center;
+    gap: 15px;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+
+/* ABOUT SECTION */
+
+.about {
+    background: var(--cream);
+}
+
+.about-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 65px;
+}
+
+.about-image {
+    position: relative;
+}
+
+.about-image img {
+    height: 460px;
+    border-radius: 12px;
+}
+
+.image-caption {
+    position: absolute;
+    bottom: 20px;
+    left: 20px;
+    background: white;
+    padding: 16px 20px;
+    border-left: 4px solid var(--gold);
+    border-radius: 5px;
+}
+
+.image-caption span {
+    display: block;
+    font-weight: 800;
+    color: var(--green);
+}
+
+.image-caption small {
+    color: var(--muted);
+}
+
+.about-content h2,
+.section-heading h2,
+.contact-content h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(29px, 4vw, 42px);
+    color: var(--green);
+    line-height: 1.25;
+    margin-bottom: 22px;
+}
+
+.about-content h2 span {
+    color: var(--gold);
+    display: block;
+}
+
+.about-content p {
+    margin-bottom: 17px;
+    color: #656b64;
+    font-size: 14px;
+}
+
+.text-link {
+    display: inline-block;
+    color: var(--green);
+    font-weight: 800;
+    margin-top: 12px;
+}
+
+
+/* WHY CHOOSE US */
+
+.why-us {
+    background: white;
+}
+
+.section-heading {
+    text-align: center;
+    max-width: 680px;
+    margin: 0 auto 50px;
+}
+
+.section-heading h2 {
+    margin-bottom: 15px;
+}
+
+.section-heading p {
+    color: var(--muted);
+    font-size: 14px;
+}
+
+.benefits-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 22px;
+}
+
+.benefit-card {
+    padding: 30px 23px;
+    background: var(--cream);
+    border-radius: 10px;
+    border-bottom: 3px solid transparent;
+    transition: 0.3s;
+}
+
+.benefit-card:hover {
+    transform: translateY(-7px);
+    border-bottom-color: var(--gold);
+    box-shadow: 0 12px 30px rgba(0,0,0,0.07);
+}
+
+.benefit-icon {
+    width: 52px;
+    height: 52px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #e8eee7;
+    color: var(--green);
+    border-radius: 50%;
+    font-size: 24px;
+    margin-bottom: 20px;
+}
+
+.benefit-card h3 {
+    font-family: 'Playfair Display', serif;
+    color: var(--green);
+    font-size: 19px;
+    margin-bottom: 12px;
+}
+
+.benefit-card p {
+    color: var(--muted);
+    font-size: 13px;
+}
+
+
+/* PRODUCTS SECTION */
+
+.products {
+    background: var(--cream);
+}
+
+.products-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 27px;
+}
+
+.product-card {
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.04);
+    transition: 0.3s;
+}
+
+.product-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 12px 30px rgba(0,0,0,0.10);
+}
+
+.product-image {
+    height: 230px;
+    overflow: hidden;
+    background: #e8e5dc;
+}
+
+.product-image img {
+    height: 100%;
+    transition: 0.4s;
+}
+
+.product-card:hover .product-image img {
+    transform: scale(1.06);
+}
+
+.product-info {
+    padding: 23px;
+}
+
+.product-category {
+    color: var(--gold);
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.product-info h3 {
+    color: var(--green);
+    font-family: 'Playfair Display', serif;
+    font-size: 22px;
+    margin: 8px 0;
+}
+
+.product-info p {
+    color: var(--muted);
+    font-size: 13px;
+    margin-bottom: 20px;
+}
+
+.order-button {
+    background: var(--green);
+    color: white;
+    border: none;
+    padding: 12px 16px;
+    border-radius: 5px;
+    font-size: 12px;
+    font-weight: 700;
+    width: 100%;
+    transition: 0.3s;
+}
+
+.order-button:hover {
+    background: var(--gold);
+    color: var(--dark-green);
+}
+
+.products-footer {
+    text-align: center;
+    margin-top: 45px;
+}
+
+.products-footer p {
+    margin-bottom: 18px;
+    color: var(--muted);
+    font-size: 14px;
+}
+
+
+/* BULK ORDERS */
+
+.bulk-banner {
+    background: var(--green);
+    color: white;
+    padding: 65px 0;
+}
+
+.bulk-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+}
+
+.bulk-content h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 35px;
+    margin-bottom: 12px;
+}
+
+.bulk-content p {
+    color: #d8e0d9;
+    max-width: 580px;
+    font-size: 14px;
+}
+
+.bulk-content .primary-button {
+    background: var(--gold);
+    color: var(--dark-green);
+    white-space: nowrap;
+}
+
+
+/* CONTACT SECTION */
+
+.contact {
+    background: white;
+}
+
+.contact-grid {
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr;
+    gap: 70px;
+    align-items: center;
+}
+
+.contact-content h2 {
+    max-width: 550px;
+}
+
+.contact-content > p {
+    color: var(--muted);
+    font-size: 14px;
+    margin-bottom: 28px;
+}
+
+.contact-detail {
+    margin-bottom: 20px;
+}
+
+.contact-detail strong {
+    color: var(--green);
+    font-size: 14px;
+}
+
+.contact-detail p {
+    color: var(--muted);
+    font-size: 14px;
+}
+
+.contact-box {
+    background: var(--cream);
+    padding: 45px 30px;
+    border-radius: 12px;
+    text-align: center;
+}
+
+.contact-box-icon {
+    font-size: 45px;
+    color: var(--gold);
+    margin-bottom: 15px;
+}
+
+.contact-box h3 {
+    color: var(--green);
+    font-family: 'Playfair Display', serif;
+    font-size: 25px;
+    margin-bottom: 15px;
+}
+
+.contact-box p {
+    color: var(--muted);
+    font-size: 14px;
+    margin-bottom: 25px;
+}
+
+.whatsapp-button {
+    display: inline-block;
+    background: #168b50;
+    color: white;
+    padding: 14px 25px;
+    border-radius: 5px;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+
+/* FOOTER */
+
+.footer {
+    background: var(--dark-green);
+    color: white;
+    padding: 55px 0 20px;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+    padding-bottom: 35px;
+}
+
+.footer-logo {
+    font-family: 'Playfair Display', serif;
+    font-size: 23px;
+    font-weight: 800;
+    color: white;
+}
+
+.footer-content p {
+    max-width: 350px;
+    color: #bdc8bf;
+    font-size: 13px;
+    margin-top: 12px;
+}
+
+.footer-links {
+    display: flex;
+    gap: 22px;
+    flex-wrap: wrap;
+}
+
+.footer-links a {
+    color: #e2e8e2;
+    font-size: 13px;
+}
+
+.footer-links a:hover {
+    color: var(--gold);
+}
+
+.copyright {
+    border-top: 1px solid rgba(255,255,255,0.15);
+    text-align: center;
+    padding-top: 20px;
+    color: #bdc8bf;
+    font-size: 12px;
+}
+
+
+/* FLOATING WHATSAPP */
+
+.floating-whatsapp {
+    position: fixed;
+    right: 22px;
+    bottom: 22px;
+    z-index: 900;
+    background: #168b50;
+    color: white;
+    padding: 14px 20px;
+    border-radius: 40px;
+    font-weight: 700;
+    font-size: 13px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+}
+
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 900px) {
+
+    .nav-links {
+        gap: 13px;
+    }
+
+    .nav-links a {
+        font-size: 11px;
+    }
+
+    .benefits-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .about-grid,
+    .contact-grid {
+        gap: 35px;
+    }
+
+    .products-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+@media (max-width: 650px) {
+
+    .section-padding {
+        padding: 65px 0;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .navbar {
+        flex-wrap: wrap;
+        padding: 17px 0;
+    }
+
+    .nav-links {
+        display: none;
+        flex-direction: column;
+        width: 100%;
+        align-items: flex-start;
+        padding: 20px;
+        background: var(--cream);
+        gap: 18px;
+    }
+
+    .nav-links.active {
+        display: flex;
+    }
+
+    .nav-button {
+        display: none;
+    }
+
+    .hero {
+        min-height: 570px;
+        background-position: center;
+    }
+
+    .hero h1 {
+        font-size: 39px;
+    }
+
+    .hero p {
+        font-size: 14px;
+    }
+
+    .trust-grid {
+        grid-template-columns: repeat(2, 1fr);
+        font-size: 11px;
+    }
+
+    .about-grid,
+    .contact-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .about-image img {
+        height: 300px;
+    }
+
+    .benefits-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .products-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .product-image {
+        height: 250px;
+    }
+
+    .bulk-content {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .bulk-content h2 {
+        font-size: 29px;
+    }
+
+    .footer-content {
+        flex-direction: column;
+    }
+
+    .footer-links {
+        gap: 15px;
+    }
+
+}
