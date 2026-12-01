@@ -13,7 +13,9 @@
 const BUSINESS_WHATSAPP = "2349013245918"; // Replace this with the actual business WhatsApp number.
 
 // Replace this with the actual business address.
-const BUSINESS_ADDRESS = "Add your business address here";
+const BUSINESS_ADDRESS = "No 1, Rev Fr.Anthony Udogu Street, Off Obinagu Rd, Opposite St. Francis Catholic Church, Awka, Anambra State.";
+
+const BUSINESS_PHONE = "2348035894959";
 
 
 /* WHATSAPP ORDERING */
@@ -79,6 +81,18 @@ document.addEventListener("DOMContentLoaded", function () {
     if (BUSINESS_WHATSAPP !== "2349013245918") {
         phoneDisplay.textContent = "+" + BUSINESS_WHATSAPP;
     }
+
+    const call link = document.getElementById("callLink");
+    if (call link) {
+        call link.href = "tel:+" + BUSINESS_PHONE;
+    }
+
+    <p>
+        <strong>Phone</strong>
+        <a id="callLink" href="#">
+            Call Marvelous Express
+        </a>
+    </p>
 ``
     const contactMessage =
         "Hello MARVELOUS EXPRESS! I would like to make an enquiry.";
