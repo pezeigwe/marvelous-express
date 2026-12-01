@@ -78,8 +78,8 @@ document.addEventListener("DOMContentLoaded", function () {
     const phoneDisplay =
         document.getElementById("phoneDisplay");
 
-    if (BUSINESS_WHATSAPP !== "2349013245918") {
-        phoneDisplay.textContent = "+" + BUSINESS_WHATSAPP;
+    if (phoneDisplay) {
+        phoneDisplay.textContent = "+" +BUSINESS_WHATSAPP;
     }
 
     const call link = document.getElementById("callLink");
@@ -87,12 +87,20 @@ document.addEventListener("DOMContentLoaded", function () {
         call link.href = "tel:+" + BUSINESS_PHONE;
     }
 
-    <p>
-        <strong>Phone</strong>
-        <a id="callLink" href="#">
-            Call Marvelous Express
-        </a>
-    </p>
+   document.getElementById("addressDisplay").textContent =
+    BUSINESS_ADDRESS;
+
+const phoneDisplay = document.getElementById("phoneDisplay");
+
+if (phoneDisplay) {
+    phoneDisplay.textContent = "+" + BUSINESS_WHATSAPP;
+}
+
+const callLink = document.getElementById("callLink");
+
+if (callLink) {
+    callLink.href = "tel:+" + BUSINESS_PHONE;
+}
 ``
     const contactMessage =
         "Hello MARVELOUS EXPRESS! I would like to make an enquiry.";
