@@ -771,3 +771,31 @@ button {
     }
 
 }
+.other-products {
+    margin: 40px 0;
+    padding: 25px;
+    background: #f8f8f8;
+    border-radius: 12px;
+}
+
+.other-products h2 {
+    color: #234d20;
+    margin-bottom: 18px;
+}
+
+.other-products ul {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 12px;
+    padding-left: 20px;
+}
+
+.other-products li {
+    font-size: 16px;
+    color: #333;
+}
+
+.other-products p {
+    margin-top: 20px;
+    line-height: 1.6;
+}
